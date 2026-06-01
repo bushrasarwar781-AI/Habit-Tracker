@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Habit Tracker</h1>
+
+    <div class="controls">
+        <input type="text" id="habitInput" placeholder="Enter a habit">
+        <button onclick="addHabit()">Add Habit</button>
+    </div>
+
+    <div class="week-controls">
+        <button onclick="changeWeek(-1)">Previous Week</button>
+        <button onclick="goToCurrentWeek()">Current Week</button>
+        <button onclick="changeWeek(1)">Next Week</button>
+    </div>
+
+    <div id="weekLabel"></div>
+
+    <div id="emptyState">
+        No habits yet. Add your first habit!
+    </div>
+
+    <div class="table-container">
+        <table id="habitTable"></table>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
